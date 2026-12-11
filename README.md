@@ -15,6 +15,16 @@
 
 </div>
 
+<div align="center">
+
+<a id="top"></a>
+
+**🇯🇵 [日本語](#japanese) | 🇺🇸 [English](#english)**
+
+</div>
+
+<a id="japanese"></a>
+
 ---
 
 ## 👋 About me / 自己紹介
@@ -124,6 +134,85 @@
 - 📝 Qiita: [koheip](https://qiita.com/koheip)
 - 📘 Zenn: [koheip](https://zenn.dev/koheip)
 
+<div align="right"><sub><a href="#english">↓ 🇺🇸 English</a></sub></div>
+
+---
+
+<a id="english"></a>
+
+<div align="right"><sub><a href="#japanese">↑ 🇯🇵 日本語</a></sub></div>
+
+## 👋 About me
+
+- 🎓 **ZEN University** (online), Intelligent Informatics, **2nd year**, graduating in **March 2030**. I check what I learn in machine learning and deep learning by turning it into working software.
+- 🎯 Aspiring **AI / ML engineer**. On my own, I build apps with generative AI, from planning through release.
+- 📍 Based in **Yamaguchi, Japan**. Open to remote work, relocation, and roles anywhere in Japan or abroad. Internships and side jobs are welcome.
+- 🛠️ Published **Kanpe** and **Kamimegu** on the App Store. I take part in Kaggle and publish personal projects on GitHub and Hugging Face. My technical articles are on Qiita and Zenn.
+
+---
+
+## 🚀 Projects
+
+### Published
+
+| | Project | Description | Tech |
+| :-: | :-- | :-- | :-- |
+| 💬 | **[Kanpe](https://dskkpufugmlal.cloudfront.net)** · [App Store](https://apps.apple.com/app/id6839653712) | An AI app that listens to a conversation and suggests replies on the spot (conversation assistance). Released iOS 1.0 with subscriptions (Plus / Pro). The web version runs on AWS (Sydney). | Gemini / iOS / Web / AWS |
+| 📱 | **[Kamimegu](https://apps.apple.com/jp/app/id6821107881)** · [Qiita](https://qiita.com/koheip/items/ae6963c09cd4c4f60a48) | A digital goshuin (shrine stamp) book app for iOS that keeps your stamps as photos. In v1.1, a companion kami introduces shrines (API Gateway → Lambda → Gemini). | Expo / React Native / TypeScript / SQLite / Lambda / Gemini |
+| 🐦‍⬛ | **[Yata](https://github.com/koheip/yata)** · [Zenn](https://zenn.dev/koheip/articles/yata-local-ai-assistant) | A Japanese AI assistant that runs on your own PC. Conversations and records are stored locally on the PC. Released v0.1.0 as open source. | Open source / Local-first |
+| 🤖 | **[Karakuri](https://koheip-karakuri.vercel.app)** | A sharing platform for robotics and physical AI. A web beta is live. I made promotional commercials in Japanese and English myself and announced them on social media.<br>[CM (Japanese)](https://youtu.be/X7NeS3_AKKw) · [Short](https://youtube.com/shorts/mP622TyRQGQ) · [CM (English)](https://youtu.be/SE11bz55_I8) · [Short](https://youtube.com/shorts/04Fvf1dqR4A) | Next.js / TypeScript / Vercel / Neon / Cloudflare R2 |
+| 🧠 | **[Mini-GPT](https://huggingface.co/spaces/koheip/mini-gpt-ja-demo)** · [Model](https://huggingface.co/koheip/mini-gpt-ja) · [GitHub](https://github.com/koheip/mini-llm) | A Japanese decoder-only Transformer with about 900K parameters, implemented in PyTorch alone. Character-level tokenizer, causal self-attention, and conversation tuning. You can chat with it in the browser demo. | PyTorch / Transformer / Python / Hugging Face |
+| 📄 | **[rag-doc-qa](https://github.com/koheip/rag-doc-qa)** · [Zenn](https://zenn.dev/koheip/articles/rag-visible-sources) | A RAG chat that answers questions about Japanese PDFs. It embeds with multilingual-e5, searches with FAISS, and answers with Gemini, and it shows which sources it used. | Streamlit / FAISS / Gemini |
+| 📊 | **[Hifumi](https://hifumi.onrender.com)** · [GitHub](https://github.com/koheip/hifumi) | A web app that takes an uploaded Excel file, summarizes it, and produces a report with charts. Built with FastAPI and hosted on Render. Coursework at ZEN University. | FastAPI / Python / Excel / Render |
+| 🧩 | **[Kotoshiro](https://chromewebstore.google.com/detail/japkjkbjgjedcpogfhpojehohplleijo)** · [Privacy](https://koheip.github.io/profile-translator-privacy/) | An unofficial Chrome extension that translates LinkedIn profiles on your device using the browser's built-in translator. Its store name is "プロフィール翻訳（LinkedIn向け）" (Profile Translator for LinkedIn). | JavaScript / Chrome Extension / Translator API |
+
+### In progress
+
+| | Project | Description | Tech |
+| :-: | :-- | :-- | :-- |
+| 🔎 | **[KIZASHI](https://koheip-kizashi.vercel.app)** | A site for finding Japanese startups by field, stage, and prefecture. Still in development; you can try the public version. | Next.js / Vercel |
+| 🎙️ | **KoePrep AI** | A desktop app for mock interviews by voice with an interviewer avatar. It analyzes your speech and appearance, and keeps evaluations with a radar chart plus your practice history. A Windows build is ready. | React 19 / TypeScript / Electron / Gemini / OpenAI Realtime |
+| 🛡️ | **Aegis** | A security-defense AI that detects suspicious access and blocks it automatically. It supports dynamic IP blocking in Nginx, safe mode and production mode, and an allow list, and integrates with Cloudflare, AWS, GCP, and OS firewalls. | Python / Docker Compose / Nginx |
+| 🦾 | **[Robot Assembly Navi](https://github.com/koheip/koheip-robo-navi)** | A prototype web app that watches camera footage and guides robot assembly by voice. You control it by saying "next" or "go back". Before power-on, it does not move on until a person has checked. | Gemini Live / Node.js / Voice |
+| 🔑 | **[kagi](https://github.com/koheip/kagi)** | A secret broker that keeps AI agents from holding real API keys. It hands out only short-lived tokens and certificates, and injects the real key at request time. Written with the Go standard library only. Includes a Kubernetes (Kustomize) setup: a StatefulSet, a default-deny NetworkPolicy, and Pod Security Admission (restricted), with a kind demo and manifest validation in CI. | Go / mTLS / Kubernetes / Security |
+
+### Competitions
+
+| | Project | Description | Tech |
+| :-: | :-- | :-- | :-- |
+| 🏁 | **[Gemma 4 Developer Agent](https://www.kaggle.com/competitions/gemma-4-developer-agent)** · [Retrospective](https://zenn.dev/koheip/articles/gemma4-first-place-writeup-retro) | **Submitted.** Private leaderboard **3,531 / 7,238** (no medal). I built and published 193 evaluation tasks validated with the official harness (154 practice, 39 held-out), and compared 14 agent configurations against the p2 baseline. I found that configurations that were on par on an A100 lost on the scorer's 4×L4 (14 to 4), and concluded that under a fixed time budget, "moving fast beats thinking long". I published the 31B LoRA adapters (v1–v4) and the 31B→E4B distillation as negative results, and submitted two papers to the paper track. I also took part in ARC-AGI-3 and others.<br>Published: [Configs](https://huggingface.co/koheip/gemma4-swe-agent-configs) · [LoRA 31B](https://huggingface.co/koheip/gemma4-swe-agent-lora-31b) · [LoRA E4B](https://huggingface.co/koheip/gemma4-swe-agent-lora-e4b) · [Practice 154](https://huggingface.co/datasets/koheip/gemma4-swe-practice-154) · [Held-out 39](https://huggingface.co/datasets/koheip/gemma4-swe-heldout-39) · Papers: [Fast Beats Deep](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1793001375833) · [Off-Distribution Tasks](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/off-distribution-tasks-on-the-scorers-hardware) | Gemma 4 / Google ADK / PEFT / LoRA / Python |
+
+---
+
+## ✍️ Writing
+
+I write about personal projects with generative AI, billing, and agent design.
+
+- **Qiita** — [What I considered when adding generative-AI shrine introductions to my indie iOS app (API Gateway + Lambda + Gemini / consent and privacy)](https://qiita.com/koheip/items/ae6963c09cd4c4f60a48) *(Japanese)*
+- **Zenn** — [I built "Yata", a Japanese AI assistant that runs on your own PC](https://zenn.dev/koheip/articles/yata-local-ai-assistant) *(Japanese)*
+- **Zenn** — [Introducing RevenueCat for indie developers: receipt validation and how to organize billing](https://zenn.dev/koheip/articles/introducing-revenuecat-for-indie-devs) *(Japanese)*
+- **Zenn** — [Do you need a subscription to connect to MCP? Billing models for AI agents, as seen with Mobbin](https://zenn.dev/koheip/articles/mobbin-mcp-subscription) *(Japanese)*
+- **Zenn** — [I built a RAG demo for Japanese PDFs that shows which sources it used, not just a plausible-sounding answer](https://zenn.dev/koheip/articles/rag-visible-sources) *(Japanese)*
+- **Zenn** — [Reading the 1st-place writeup of the Gemma 4 competition from my straightforward 3,531st place](https://zenn.dev/koheip/articles/gemma4-first-place-writeup-retro) *(Japanese)*
+
+[Qiita](https://qiita.com/koheip) · [Zenn](https://zenn.dev/koheip)
+
+---
+
+## 📫 Contact
+
+Happy to talk about work, internships, side jobs, or building things together. Please reach out through the links below.
+
+- 🌐 Portfolio: [koheip.github.io](https://koheip.github.io)
+- 💻 GitHub: [koheip](https://github.com/koheip)
+- 🤗 Hugging Face: [koheip](https://huggingface.co/koheip)
+- 💼 LinkedIn: [kohei-matsunobe](https://www.linkedin.com/in/kohei-matsunobe)
+- 🤝 Wantedly: [kouhei_matsuno_c](https://www.wantedly.com/id/kouhei_matsuno_c)
+- 📝 Qiita: [koheip](https://qiita.com/koheip)
+- 📘 Zenn: [koheip](https://zenn.dev/koheip)
+
+<div align="center"><sub><a href="#top">↑ Back to top</a></sub></div>
+
 <div align="center">
 
 <sub>⛩️ Thanks for visiting. ご覧いただきありがとうございます。</sub>
@@ -131,3 +220,4 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b91c1c,100:1f2937&height=80&section=footer" alt="" />
 
 </div>
+
